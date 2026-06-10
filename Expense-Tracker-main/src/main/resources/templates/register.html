@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Register</title>
+    <link rel="stylesheet" th:href="@{/css/modern-ui.css}">
+</head>
+<body>
+<div class="container">
+
+    <h1>Create Account</h1>
+
+    <form action="/register" method="post">
+
+        <div class="input-box">
+            <input type="text" name="name" placeholder="Full Name" required>
+        </div>
+
+        <div class="input-box">
+            <input type="email" name="email" placeholder="Email" required>
+        </div>
+
+        <div class="input-box">
+            <input type="password" name="password" placeholder="Password" required>
+        </div>
+
+        <button type="submit" class="btn">Register</button>
+
+    </form>
+
+    <div class="link">
+        Already have account?
+        <a href="/login">Login</a>
+    </div>
+
+</div>
+
+</body>
+</html>

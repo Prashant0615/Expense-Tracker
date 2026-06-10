@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+
+    <title>Dashboard</title>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+</head>
+
+<body>
+<body>
+
+    <h1>Expense Tracker Dashboard</h1>
+
+    <p>
+        Welcome back! Monitor your expenses and income smartly.
+    </p>
+
+    <div class="dashboard-container">
+
+        <!-- Expense Card -->
+
+        <div class="card expense">
+
+            <h2>Total Expenses</h2>
+
+            <div class="amount">$2542</div>
+
+           <div class="info">
+
+    <p>Monthly : $2542</p>
+    <p>Weekly : $0</p>
+    <p>Yearly : $2542</p>
+
+</div>
+        </div>
+
+        <!-- Income Card -->
+
+        <div class="card income">
+
+            <h2>Total Income</h2>
+
+            <div class="amount">$10000</div>
+
+            <div class="info">
+
+                Monthly: $10000 <br>
+                Weekly: $0 <br>
+                Yearly: $10000
+
+            </div>
+
+        </div>
+
+        <!-- Transaction Card -->
+
+        <div class="card transaction">
+
+            <h2>Total Transactions</h2>
+
+            <div class="amount">3</div>
+
+            <div class="info">
+
+                Monthly: 3 <br>
+                Weekly: 0 <br>
+                Yearly: 3
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <a href="/reports" class="btn">
+        View Reports
+    </a>
+
+</body>
+</html>
